@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Panel de Cupones</title>
+        <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="admin.css" />
+    </head>
+    <body>
+        <!-- Menú superior -->
+        <header class="sticky top-0 z-50">
+            <nav class="flex justify-between items-center px-6 py-3">
+                <div class="flex space-x-4">
+                    <button id="menuList" class="menu-btn">Listado</button>
+                    <button id="menuNew" class="menu-btn">Alta</button>
+                </div>
+                <button id="btnLogout" class="bg-red-500 text-white px-4 py-1 rounded hover:bg-red-600">
+                    Cerrar sesión
+                </button>
+            </nav>
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="p-6">
+            <div id="contentArea">
+                <!-- Aquí se cargará la tabla o formulario -->
+            </div>
+        </main>
+
+        <!-- JS -->
+        <script src="admin.js"></script>
+    </body>
+</html>

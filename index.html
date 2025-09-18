@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Gestión de Cupones</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <h1>TPV - Ingreso de Cupón</h1>
+
+            <div class="main-content">
+                <!-- Panel izquierdo: inputs y teclado -->
+                <div class="left-panel">
+                    <!-- Contenedor para el mensaje de error -->
+                    <div id="errorMessage" class="error-message" style="display: none">
+                        <p id="errorText">¡Error! El cupón no existe o no es válido.</p>
+                    </div>
+
+                    <!-- Entrada para el ID del cupón -->
+                    <div class="input-container">
+                        <input
+                            type="text"
+                            id="couponInput"
+                            class="coupon-input"
+                            placeholder="Introduce el código del cupón"
+                            autofocus />
+                        <button id="validateCouponBtn" class="btn" onclick="validateCoupon()">Validar Cupón</button>
+                    </div>
+
+                    <!-- Input para descontar saldo (invisible por defecto) -->
+                    <div id="saldoInputContainer" style="display: none; margin-top: 10px">
+                        <input
+                            type="text"
+                            id="saldoInput"
+                            class="coupon-input"
+                            placeholder="Introduce cantidad a descontar" />
+                        <button id="descontarBtn" class="btn" style="display: none">Descontar</button>
+                        <button id="cancelarBtn" class="btn" style="display: none" onclick="clearCouponResult()">
+                            Cancelar
+                        </button>
+                    </div>
+
+                    <!-- Teclado numérico -->
+                    <div class="num-pad">
+                        <button class="num-btn">1</button>
+                        <button class="num-btn">2</button>
+                        <button class="num-btn">3</button>
+                        <button class="num-btn">4</button>
+                        <button class="num-btn">5</button>
+                        <button class="num-btn">6</button>
+                        <button class="num-btn">7</button>
+                        <button class="num-btn">8</button>
+                        <button class="num-btn">9</button>
+                        <button class="num-btn">0</button>
+                        <button class="num-btn">.</button>
+                        <button class="num-btn">C</button>
+                        <button class="num-btn">⌫</button>
+                    </div>
+                </div>
+
+                <!-- Panel derecho: resultados y movimientos -->
+                <div class="right-panel">
+                    <div id="couponResult" class="result-container">
+                        <p><strong>Descripción:</strong> <span id="description"></span></p>
+                        <p><strong id="quantityLabel"></strong> <span id="quantity"></span></p>
+
+                        <!-- Historial de movimientos -->
+                        <div id="movimientos" style="margin-top: 10px"></div>
+
+                        <!-- Botones de tiendas -->
+                        <div id="storesButtons" style="margin-top: 15px; display: flex; flex-wrap: wrap"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

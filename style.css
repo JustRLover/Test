@@ -1,0 +1,194 @@
+/* -----------------------------------
+   Reset y estilos básicos
+----------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* -----------------------------------
+   Contenedor principal
+----------------------------------- */
+.container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 900px;
+    max-height: 700px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Título */
+.container h1 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Contenido dividido en dos mitades */
+.main-content {
+    display: flex;
+    gap: 20px;
+    height: 100%;
+}
+
+/* Panel izquierdo: inputs y teclado */
+.left-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Panel derecho: resultados y botones */
+.right-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    border-left: 2px solid #ddd;
+    padding-left: 15px;
+}
+
+/* Inputs y botones */
+.input-container input,
+.coupon-input {
+    padding: 10px;
+    font-size: 1.2em;
+    width: 100%;
+    margin-bottom: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+}
+
+.btn {
+    padding: 10px 15px;
+    font-size: 1em;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #45a049;
+}
+
+/* Resultados y mensajes de error */
+.result-container {
+    display: block;
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.1em;
+    border: 2px solid #f5c6cb;
+}
+
+.error-message p {
+    margin: 0;
+}
+
+/* Num pad */
+.num-pad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.num-btn {
+    padding: 20px;
+    font-size: 1.5em;
+    background-color: #f0f0f0;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.num-btn:hover {
+    background-color: #ddd;
+}
+
+/* Botones de tiendas */
+.store-btn {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    padding: 5px 8px;
+    margin: 3px;
+    flex: 0 0 auto;
+}
+
+.store-btn:hover {
+    background-color: #45a049;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cantidad-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.cantidad-control button {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    margin: 0 10px;
+}
+
+#cantidadSeleccionada {
+    width: 50px;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.result-container p {
+    text-align: left;
+}
+
+#movimientos {
+    text-align: left;
+}
